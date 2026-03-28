@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMEA Herbal | Nature Meets Luxury</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;}
+body{background:#000;color:white;overflow-x:hidden;}
+.reel{position:relative;height:100vh;width:100%;overflow:hidden;display:flex;align-items:flex-end;}
+video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-1;background: #111;}
+.reel::after{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(to top, rgba(0,0,0,0.9) 10%, transparent 60%);z-index:0;}
+.overlay{position:relative;z-index:1;padding:30px;width:100%;}
+.logo{width:80px;height:80px;border-radius:50%;border:2px solid gold;margin-bottom:15px;box-shadow:0 0 20px rgba(255,215,0,0.3);}
+.overlay h1{font-size:28px;margin-bottom:5px;letter-spacing:1px;}
+.overlay p{font-size:15px;color:#ccc;}
+.organic-tagline{color:#90ee90;font-weight:bold;font-size:14px;margin:10px 0;display:flex;align-items:center;gap:5px;}
+.buttons{display:flex;gap:10px;margin-top:15px;}
+button{flex:1;padding:12px;border:none;border-radius:25px;cursor:pointer;font-weight:bold;font-size:14px;transition:0.3s;}
+.shop{background:gold;color:black;}
+.wa{background:#25D366;color:white;}
+button:active{transform:scale(0.95);}
+.products{background:#0a0a0a;padding:50px 20px;}
+.products h2{text-align:center;margin-bottom:30px;font-size:22px;color:gold;text-transform:uppercase;letter-spacing:2px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:15px;max-width:900px;margin:0 auto;}
+.card{background:#1a1a1a;border-radius:12px;overflow:hidden;text-align:center;border:1px solid #333;transition:0.3s;}
+.card:hover{border-color:gold;transform:translateY(-5px);}
+.img-box{width:100%;height:200px;overflow:hidden;}
+.card img{width:100%;height:100%;object-fit:cover;}
+.card h3{padding:15px 10px;font-size:14px;font-weight:500;}
+@media (max-width:480px){.grid{grid-template-columns:repeat(2,1fr);}}
+</style>
+</head>
+<body>
+<section class="reel">
+<video autoplay muted loop playsinline poster="logo.png">
+<source src="your-reel.mp4" type="video/mp4">
+</video>
+<div class="overlay">
+<img src="logo.png" class="logo">
+<h1>LUMEA Herbal 🌿</h1>
+<p>Where Nature Meets Luxury Glow</p>
+<div class="organic-tagline">🌿 Totally Organic & Handmade</div>
+<div class="buttons">
+<button class="shop" onclick="scrollProducts()">Shop Collection</button>
+<button class="wa" onclick="whatsapp()">WhatsApp Us</button>
+</div>
+</div>
+</section>
+
+<section class="products" id="products">
+<h2>Our Organic Secrets</h2>
+<div class="grid">
+<div class="card"><div class="img-box"><img src="herbal-oil.jpg"></div><h3>LUMEA Herbal Hair Oil</h3></div>
+<div class="card"><div class="img-box"><img src="herbal-serum.jpg"></div><h3>LUMEA Herbal Serum</h3></div>
+<div class="card"><div class="img-box"><img src="herbal-shampoo.jpg"></div><h3>LUMEA Herbal Shampoo</h3></div>
+</div>
+</section>
+
+<script>
+function scrollProducts(){document.getElementById("products").scrollIntoView({behavior:"smooth"});}
+function whatsapp(){window.open("https://wa.me/923336015570?text=Hi%20LUMEA!%20I'm%20interested%20in%20your%20organic%20hair%20oil.","_blank");}
+</script>
+</body>
+</html>
